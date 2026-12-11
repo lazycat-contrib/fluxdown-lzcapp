@@ -44,8 +44,8 @@ application:
             retryIntervalMs: 300
 services:
   fluxdown-server:
-    # upstream: ghcr.io/zerx-lab/fluxdown-server:0.6.13
-    image: ghcr.1ms.run/zerx-lab/fluxdown-server:0.6.13
+    # upstream: ghcr.io/zerx-lab/fluxdown-server:0.6.14
+    image: ghcr.1ms.run/zerx-lab/fluxdown-server:0.6.14
     environment:
       - FLUXDOWN_TOKEN={{ .U.token }}
       - FLUXDOWN_LANG={{ .U.lang }}
